@@ -10,18 +10,18 @@
 <style>
 :root {
   /* ── Paleta exata @dr.hiagoamorim ── */
-  --navy:        #0B1629;   /* fundo principal stories */
-  --navy-mid:    #0E2348;   /* fundo educativo */
-  --navy-deep:   #080F1E;   /* fundo confessional/preto */
-  --navy-cta:    #060E1C;   /* fundo CTA */
-  --blue-brand:  #7EB8F7;   /* azul claro — handle/especialidade */
-  --gold:        #B8965A;   /* dourado assinatura */
-  --gold-light:  #D4AF7A;
-  --bg:          #F0F3F8;   /* fundo da página — levemente azulado */
+  --navy:        #0D1B3E;   /* fundo principal stories */
+  --navy-mid:    #0D1B3E;   /* fundo educativo */
+  --navy-deep:   #0D1B3E;   /* fundo confessional/preto */
+  --navy-cta:    #0D1B3E;   /* fundo CTA */
+  --blue-brand:  #2D6090;   /* azul claro — handle/especialidade */
+  --gold:        #D4896C;   /* dourado assinatura */
+  --gold-light:  #D4896C;
+  --bg:          #F7F4EF;   /* fundo da página — levemente azulado */
   --card:        #FFFFFF;
-  --text:        #0B1629;   /* mesmo navy como texto escuro */
-  --muted:       #5A6A82;
-  --border:      #D8E2F0;
+  --text:        #0D1B3E;   /* mesmo navy como texto escuro */
+  --muted:       #0D1B3E;
+  --border:      #7C9A8A;
   --red:         #DC2626;
   --amber:       #D97706;
   --green:       #059669;
@@ -46,7 +46,7 @@ body {
   top: 0;
   z-index: 200;
   box-shadow: 0 2px 28px rgba(0,0,0,.5);
-  border-bottom: 1px solid rgba(126,184,247,0.08);
+  border-bottom: 1px solid rgba(45,96,144,0.08);
 }
 .header-inner {
   max-width: 780px;
@@ -91,7 +91,7 @@ body {
 .progress-bg {
   max-width: 780px;
   margin: 0 auto;
-  background: rgba(126,184,247,0.12);
+  background: rgba(45,96,144,0.12);
   height: 2px;
   border-radius: 2px;
   overflow: hidden;
@@ -127,14 +127,14 @@ body {
   color: #fff;
   position: relative;
   overflow: hidden;
-  border: 1px solid rgba(126,184,247,0.08);
+  border: 1px solid rgba(45,96,144,0.08);
 }
 .welcome-card::before {
   content:'';
   position: absolute;
   top: -60px; left: -60px;
   width: 220px; height: 220px;
-  background: radial-gradient(circle, rgba(126,184,247,.06) 0%, transparent 70%);
+  background: radial-gradient(circle, rgba(45,96,144,.06) 0%, transparent 70%);
   border-radius: 50%;
 }
 .welcome-card::after {
@@ -162,8 +162,8 @@ body {
   opacity: .85;
 }
 .disc-box {
-  background: rgba(126,184,247,.04);
-  border: 1px solid rgba(126,184,247,.15);
+  background: rgba(45,96,144,.04);
+  border: 1px solid rgba(45,96,144,.15);
   border-radius: 12px;
   padding: 22px 24px;
   margin-bottom: 20px;
@@ -188,8 +188,8 @@ body {
   margin-top: 14px;
 }
 .role-card {
-  background: rgba(126,184,247,.05);
-  border: 1px solid rgba(126,184,247,.1);
+  background: rgba(45,96,144,.05);
+  border: 1px solid rgba(45,96,144,.1);
   border-radius: 8px;
   padding: 14px;
 }
@@ -210,7 +210,7 @@ body {
   font-size: 11px;
   font-style: italic;
   color: rgba(255,255,255,.38);
-  border-top: 1px solid rgba(126,184,247,.1);
+  border-top: 1px solid rgba(45,96,144,.1);
   padding-top: 14px;
   margin-top: 6px;
   line-height: 1.7;
@@ -254,7 +254,7 @@ body {
 .card-icon {
   width: 34px; height: 34px;
   background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 100%);
-  border: 1px solid rgba(126,184,247,.15);
+  border: 1px solid rgba(45,96,144,.15);
   border-radius: 8px;
   display: flex; align-items: center; justify-content: center;
   font-size: 15px;
@@ -309,7 +309,7 @@ textarea {
 }
 input:focus, select:focus, textarea:focus {
   border-color: var(--blue-brand);
-  box-shadow: 0 0 0 3px rgba(126,184,247,.12);
+  box-shadow: 0 0 0 3px rgba(45,96,144,.12);
 }
 input.err, select.err, textarea.err { border-color: var(--red) !important; }
 
@@ -401,7 +401,7 @@ textarea { resize: vertical; min-height: 76px; line-height: 1.6; }
   background: linear-gradient(135deg, var(--navy-deep) 0%, var(--navy) 100%);
   padding: 10px 16px;
   display: flex; align-items: center; gap: 8px;
-  border-bottom: 1px solid rgba(126,184,247,.08);
+  border-bottom: 1px solid rgba(45,96,144,.08);
 }
 .meal-hdr-label {
   font-size: 13px; font-weight: 500; color: #fff;
@@ -418,7 +418,7 @@ textarea { resize: vertical; min-height: 76px; line-height: 1.6; }
   border-top: 1px solid var(--border);
   padding: 14px 24px;
   z-index: 200;
-  box-shadow: 0 -4px 24px rgba(11,22,41,.08);
+  box-shadow: 0 -4px 24px rgba(13,27,62,.08);
 }
 .nav-inner {
   max-width: 780px; margin: 0 auto;
@@ -439,7 +439,7 @@ textarea { resize: vertical; min-height: 76px; line-height: 1.6; }
 .btn-primary {
   background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 100%);
   color: #fff;
-  box-shadow: 0 2px 12px rgba(11,22,41,.25);
+  box-shadow: 0 2px 12px rgba(13,27,62,.25);
 }
 .btn-primary:hover:not(:disabled) { opacity:.88; transform: translateY(-1px); }
 .btn-ghost  { background: transparent; color: var(--muted); border: 1.5px solid var(--border); }
@@ -511,7 +511,52 @@ textarea { resize: vertical; min-height: 76px; line-height: 1.6; }
   .welcome-card { padding: 32px 22px; }
   .radio-g.horiz { flex-direction: column; }
 }
-</style>
+
+
+
+
+/*MARCA-AUX-INICIO*/@font-face{font-family:MarcaTexto;src:url('/assets/Hanken-400.ttf');font-weight:400}@font-face{font-family:MarcaTexto;src:url('/assets/Hanken-600.ttf');font-weight:600}@font-face{font-family:MarcaNome;src:url('/assets/Newsreader-500.ttf');font-weight:500}
+        :root{--marca-navy:#0D1B3E;--marca-coral:#D4896C;--marca-creme:#F7F4EF;--marca-azul:#2D6090;--marca-sage:#7C9A8A;--navy:#0D1B3E;--navy-mid:#0D1B3E;--navy-deep:#0D1B3E;--navy-cta:#0D1B3E;--blue-brand:#2D6090;--gold:#D4896C;--gold-light:#D4896C;--bg:#F7F4EF;--card:#F7F4EF;--text:#0D1B3E;--muted:#0D1B3E;--border:#7C9A8A;--dark:#0D1B3E;--cream:#F7F4EF;--text-light:#0D1B3E;--text-muted:#0D1B3E;--serif:MarcaNome,Georgia,serif;--sans:MarcaTexto,Arial,sans-serif}
+        body,input,textarea,select,button,.btn{font-family:MarcaTexto,Arial,sans-serif}
+        body{background:var(--marca-creme);color:var(--marca-navy)}
+        a{color:var(--marca-azul);text-underline-offset:4px}
+        .logo-name,.logo-sub,.w-title,.welcome-title,.s-title,.step-title,.c-title,.card-title,.suc-title,.success-title,.disc-box h4{font-family:MarcaNome,Georgia,serif;font-weight:500}
+        .hdr,.header,.prg-wrap,.progress-wrap{background:var(--marca-navy);border-color:var(--marca-coral)}
+        .hdr,.header{border-bottom:8px solid var(--marca-coral)}
+        .hdr .logo-name,.header .logo-name{color:var(--marca-creme)}
+        .hdr .logo-sub,.header .logo-sub{color:var(--marca-coral)}
+        .logo-sub{opacity:1}
+        .step-ctr,.step-counter,.crm-badge{color:var(--marca-creme)}
+        .hdr [style*="color"],.header [style*="color"]{color:var(--marca-creme)!important}
+        .prg-fill,.progress-fill{background:var(--marca-coral)}
+        .welcome,.welcome-card{background:var(--marca-coral);color:var(--marca-navy);border-color:var(--marca-coral)}
+        .w-sub,.welcome-sub{color:var(--marca-navy);opacity:1}
+        .welcome::before,.welcome::after,.welcome-card::before,.welcome-card::after{background:none}
+        .welcome :is(p,h1,h2,h3,h4,h5,span,strong,small,li),.welcome-card :is(p,h1,h2,h3,h4,h5,span,strong,small,li){color:var(--marca-navy)}
+        .welcome [style*="color"],.welcome-card [style*="color"]{color:var(--marca-navy)!important}
+        .w-badge,.w-info,.disc-box,.role-card{background:var(--marca-creme);border-color:var(--marca-navy)}
+        .w-note,.welcome-note,.disc-warning{color:var(--marca-navy);border-color:var(--marca-navy)}
+        .card,.success,.success-wrap{background:var(--marca-creme)}
+        .c-icon,.card-icon,.meal-hdr,.q-num{background:var(--marca-navy);color:var(--marca-creme)}
+        .scale-badge{color:var(--marca-navy);background:var(--marca-sage);border-color:var(--marca-sage)}
+        .info-box{background:var(--marca-creme);border-left-color:var(--marca-sage)}
+        .info-box p{color:var(--marca-navy)}
+        input:not([type=radio]):not([type=checkbox]):not([type=range]),select,textarea{border-color:var(--marca-azul);color:var(--marca-navy)}
+        input:focus,select:focus,textarea:focus{border-color:var(--marca-azul);box-shadow:0 0 0 3px rgba(45,96,144,.18)}
+        input[type=radio],input[type=checkbox],input[type=range]{accent-color:var(--marca-navy)}
+        .btn-p,.btn-primary,.btn-s,.btn-success{background:var(--marca-navy);color:var(--marca-creme);font-weight:600}
+        .welcome .btn *,.welcome-card .btn *{color:var(--marca-creme)}
+        .welcome .btn [style*="color"],.welcome-card .btn [style*="color"]{color:var(--marca-creme)!important}
+        .btn-g,.btn-ghost{color:var(--marca-navy);border-color:var(--marca-azul)}
+        .nav,.nav-bar{background:var(--marca-creme);border-color:var(--marca-sage)}
+        .meal-hdr-label{color:var(--marca-creme)}
+        .cred-strip span{color:var(--marca-azul)}
+        :focus-visible{outline:3px solid var(--marca-azul);outline-offset:4px}
+        .hdr :focus-visible,.header :focus-visible{outline-color:var(--marca-coral)}
+        .welcome :focus-visible,.welcome-card :focus-visible{outline-color:var(--marca-navy)}
+        @media print{body{background:#fff}}
+        @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+        /*MARCA-AUX-FIM*/</style>
 </head>
 <body>
 

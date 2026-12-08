@@ -43,7 +43,62 @@
         hr { border: none; border-top: 1px solid rgba(0,0,0,0.1); margin: 3.5rem 0; }
         footer { background: var(--dark); color: rgba(255,255,255,0.6); text-align: center; padding: 2.5rem 2rem; font-size: 0.8rem; }
         footer a { color: var(--gold); }
-    </style>
+
+
+
+
+/*MARCA-AUX-INICIO*/@font-face{font-family:MarcaTexto;src:url('/assets/Hanken-400.ttf');font-weight:400}@font-face{font-family:MarcaTexto;src:url('/assets/Hanken-600.ttf');font-weight:600}@font-face{font-family:MarcaNome;src:url('/assets/Newsreader-500.ttf');font-weight:500}
+        :root{--marca-navy:#0D1B3E;--marca-coral:#D4896C;--marca-creme:#F7F4EF;--marca-azul:#2D6090;--marca-sage:#7C9A8A;--navy:#0D1B3E;--navy-mid:#0D1B3E;--navy-deep:#0D1B3E;--navy-cta:#0D1B3E;--blue-brand:#2D6090;--gold:#D4896C;--gold-light:#D4896C;--bg:#F7F4EF;--card:#F7F4EF;--text:#0D1B3E;--muted:#0D1B3E;--border:#7C9A8A;--dark:#0D1B3E;--cream:#F7F4EF;--text-light:#0D1B3E;--text-muted:#0D1B3E;--serif:MarcaNome,Georgia,serif;--sans:MarcaTexto,Arial,sans-serif}
+        body,input,textarea,select,button,.btn{font-family:MarcaTexto,Arial,sans-serif}
+        body{background:var(--marca-creme);color:var(--marca-navy)}
+        a{color:var(--marca-azul);text-underline-offset:4px}
+        .logo-name,.logo-sub,.w-title,.welcome-title,.s-title,.step-title,.c-title,.card-title,.suc-title,.success-title,.disc-box h4{font-family:MarcaNome,Georgia,serif;font-weight:500}
+        .hdr,.header,.prg-wrap,.progress-wrap{background:var(--marca-navy);border-color:var(--marca-coral)}
+        .hdr,.header{border-bottom:8px solid var(--marca-coral)}
+        .hdr .logo-name,.header .logo-name{color:var(--marca-creme)}
+        .hdr .logo-sub,.header .logo-sub{color:var(--marca-coral)}
+        .logo-sub{opacity:1}
+        .step-ctr,.step-counter,.crm-badge{color:var(--marca-creme)}
+        .hdr [style*="color"],.header [style*="color"]{color:var(--marca-creme)!important}
+        .prg-fill,.progress-fill{background:var(--marca-coral)}
+        .welcome,.welcome-card{background:var(--marca-coral);color:var(--marca-navy);border-color:var(--marca-coral)}
+        .w-sub,.welcome-sub{color:var(--marca-navy);opacity:1}
+        .welcome::before,.welcome::after,.welcome-card::before,.welcome-card::after{background:none}
+        .welcome :is(p,h1,h2,h3,h4,h5,span,strong,small,li),.welcome-card :is(p,h1,h2,h3,h4,h5,span,strong,small,li){color:var(--marca-navy)}
+        .welcome [style*="color"],.welcome-card [style*="color"]{color:var(--marca-navy)!important}
+        .w-badge,.w-info,.disc-box,.role-card{background:var(--marca-creme);border-color:var(--marca-navy)}
+        .w-note,.welcome-note,.disc-warning{color:var(--marca-navy);border-color:var(--marca-navy)}
+        .card,.success,.success-wrap{background:var(--marca-creme)}
+        .c-icon,.card-icon,.meal-hdr,.q-num{background:var(--marca-navy);color:var(--marca-creme)}
+        .scale-badge{color:var(--marca-navy);background:var(--marca-sage);border-color:var(--marca-sage)}
+        .info-box{background:var(--marca-creme);border-left-color:var(--marca-sage)}
+        .info-box p{color:var(--marca-navy)}
+        input:not([type=radio]):not([type=checkbox]):not([type=range]),select,textarea{border-color:var(--marca-azul);color:var(--marca-navy)}
+        input:focus,select:focus,textarea:focus{border-color:var(--marca-azul);box-shadow:0 0 0 3px rgba(45,96,144,.18)}
+        input[type=radio],input[type=checkbox],input[type=range]{accent-color:var(--marca-navy)}
+        .btn-p,.btn-primary,.btn-s,.btn-success{background:var(--marca-navy);color:var(--marca-creme);font-weight:600}
+        .welcome .btn *,.welcome-card .btn *{color:var(--marca-creme)}
+        .welcome .btn [style*="color"],.welcome-card .btn [style*="color"]{color:var(--marca-creme)!important}
+        .btn-g,.btn-ghost{color:var(--marca-navy);border-color:var(--marca-azul)}
+        .nav,.nav-bar{background:var(--marca-creme);border-color:var(--marca-sage)}
+        .meal-hdr-label{color:var(--marca-creme)}
+        .cred-strip span{color:var(--marca-azul)}
+        :focus-visible{outline:3px solid var(--marca-azul);outline-offset:4px}
+        .hdr :focus-visible,.header :focus-visible{outline-color:var(--marca-coral)}
+        .welcome :focus-visible,.welcome-card :focus-visible{outline-color:var(--marca-navy)}
+        @media print{body{background:#fff}}
+        @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+        .topbar,footer{background:var(--marca-navy);color:var(--marca-creme)}
+        .logo{color:var(--marca-creme)}
+        .logo span,.topbar a.back,footer a{color:var(--marca-coral)}
+        h1,h2{color:var(--marca-navy);font-family:MarcaNome,Georgia,serif;font-weight:500}
+        p,li,.updated{color:var(--marca-navy)}
+        h2::before{background:var(--marca-coral)}
+        .callout{background:var(--marca-creme);border-color:var(--marca-sage)}
+        footer{color:var(--marca-creme)}
+        .topbar :focus-visible,footer :focus-visible{outline-color:var(--marca-coral)}
+        /*MARCA-AUX-FIM*/</style>
 </head>
 <body>
     <div class="topbar">
